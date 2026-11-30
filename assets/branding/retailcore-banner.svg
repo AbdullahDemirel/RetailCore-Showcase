@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-labelledby="title description">
+  <title id="title">RetailCore</title>
+  <desc id="description">Retail operations and decision support. Navy and teal brand banner.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#14243a"/>
+      <stop offset="1" stop-color="#0b1d30"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#153c48"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#89a9bd" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="340" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="340" fill="url(#background)"/>
+    <path d="M766 0h514v340H634z" fill="url(#grid)"/>
+    <path d="M800 340 956 0h324v340z" fill="#0f766e" opacity=".12"/>
+    <path d="M944 0 788 340" stroke="#35cdbc" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M51 293h1175" stroke="#6d8ca4" stroke-opacity=".3"/>
+    <rect x="66" y="63" width="68" height="68" rx="16" fill="#2dd4bf"/>
+    <g stroke="#0b3040" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="m100 76 21 12-21 12-21-12z"/>
+      <path d="m79 98 21 12 21-12m-42 10 21 12 21-12"/>
+    </g>
+    <g font-family="Inter,Segoe UI,Arial,sans-serif">
+      <text x="66" y="221" font-size="84" font-weight="750" letter-spacing="-4" fill="#f4fafc">RetailCore</text>
+      <text x="70" y="266" font-size="25" font-weight="500" fill="#c0d8e2">Retail operations &amp; decision support</text>
+    </g>
+    <g transform="translate(1030 159)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0-93 130-20 0 53-130-20Z" fill="url(#panel)" stroke="#71e5d1" stroke-width="2"/>
+      <path d="M-130 18 0 91l130-73M-130 56 0 129l130-73" stroke="#58d4c4" stroke-width="2.5" opacity=".85"/>
+      <path d="M0-58 68-20 0 18-68-20Z" stroke="#b5f1e2" stroke-width="1.5" opacity=".75"/>
+      <circle cy="-20" r="5" fill="#b5f1e2"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1278" height="338" rx="24" fill="none" stroke="#527487" stroke-opacity=".65"/>
+</svg>

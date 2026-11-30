@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 747 44" role="img" aria-labelledby="badge-title">
+  <title id="badge-title">Java 21, Spring Boot, React, PostgreSQL, Python and Docker</title>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="650" fill="#edf9fa">
+    <rect x="1" y="5" width="115" height="32" rx="8" fill="#14243a" stroke="#426477"/>
+    <circle cx="13" cy="21" r="3.5" fill="#56d2c0"/>
+    <text x="23" y="25">Java 21</text>
+    <rect x="127" y="5" width="115" height="32" rx="8" fill="#14243a" stroke="#426477"/>
+    <circle cx="139" cy="21" r="3.5" fill="#56d2c0"/>
+    <text x="149" y="25">Spring Boot</text>
+    <rect x="253" y="5" width="115" height="32" rx="8" fill="#14243a" stroke="#426477"/>
+    <circle cx="265" cy="21" r="3.5" fill="#56d2c0"/>
+    <text x="275" y="25">React</text>
+    <rect x="379" y="5" width="115" height="32" rx="8" fill="#14243a" stroke="#426477"/>
+    <circle cx="391" cy="21" r="3.5" fill="#56d2c0"/>
+    <text x="401" y="25">PostgreSQL</text>
+    <rect x="505" y="5" width="115" height="32" rx="8" fill="#14243a" stroke="#426477"/>
+    <circle cx="517" cy="21" r="3.5" fill="#56d2c0"/>
+    <text x="527" y="25">Python</text>
+    <rect x="631" y="5" width="115" height="32" rx="8" fill="#14243a" stroke="#426477"/>
+    <circle cx="643" cy="21" r="3.5" fill="#56d2c0"/>
+    <text x="653" y="25">Docker</text>
+  </g>
+</svg>
